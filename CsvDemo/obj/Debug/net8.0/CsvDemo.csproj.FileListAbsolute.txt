@@ -1,0 +1,6 @@
+/workspace/CsvDemo/obj/Debug/net8.0/CsvDemo.csproj.AssemblyReference.cache
+/workspace/CsvDemo/obj/Debug/net8.0/CsvDemo.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/CsvDemo/obj/Debug/net8.0/CsvDemo.AssemblyInfoInputs.cache
+/workspace/CsvDemo/obj/Debug/net8.0/CsvDemo.AssemblyInfo.cs
+/workspace/CsvDemo/obj/Debug/net8.0/CsvDemo.csproj.CoreCompileInputs.cache
+/workspace/CsvDemo/obj/Debug/net8.0/CsvDemo.sourcelink.json
